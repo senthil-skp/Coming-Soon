@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Comprehensive Software Directory</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-pattern"></div>
+    <div class="container">
+        <div class="content">
+            <div class="status-badge">Coming Soon</div>
+            <h1>Your Comprehensive<br><span class="highlight">Software Directory</span></h1>
+            <p class="subtitle">We're building the ultimate platform to help you discover, compare, and choose the best software, products, and platforms for your needs.</p>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Comprehensive Search</h3>
+                    <p>Find exactly what you need from thousands of software solutions</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Smart Recommendations</h3>
+                    <p>Get personalized suggestions based on your requirements</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Detailed Comparisons</h3>
+                    <p>Compare features, pricing, and reviews side by side</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <p class="launch-text">Launching soon. Be the first to know!</p>
+                <div class="email-signup">
+                    <input type="email" placeholder="Enter your email address" class="email-input">
+                    <button class="notify-btn">Notify Me</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactive elements
+        document.querySelector('.notify-btn').addEventListener('click', function() {
+            const email = document.querySelector('.email-input').value;
+            if (email) {
+                alert('Thank you! We\'ll notify you when we launch.');
+                document.querySelector('.email-input').value = '';
+            } else {
+                alert('Please enter a valid email address.');
+            }
+        });
+
+        // Add subtle animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const features = document.querySelectorAll('.feature');
+            features.forEach((feature, index) => {
+                feature.style.animationDelay = `${index * 0.2}s`;
+            });
+        });
+    </script>
+</body>
+</html>
+
